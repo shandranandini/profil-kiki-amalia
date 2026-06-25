@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Kiki Amalia</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#5C4033;
+    padding:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.header{
+    background:linear-gradient(
+        135deg,
+        #4B3621,
+        #6F4E37,
+        #A67B5B
+    );
+    text-align:center;
+    padding:40px;
+}
+
+.header img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+}
+
+.content{
+    display:flex;
+}
+
+.menu{
+    width:30%;
+    background:#C4A484;
+    padding:20px;
+}
+
+.menu button{
+    width:100%;
+    padding:15px;
+    margin-bottom:10px;
+    border:none;
+    border-radius:8px;
+    background:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.menu button:hover{
+    background:#6F4E37;
+    color:white;
+}
+
+.detail{
+    width:70%;
+    background:#8B6B4A;
+    color:white;
+    padding:25px;
+    min-height:500px;
+}
+
+.detail h2{
+    margin-bottom:15px;
+}
+
+.detail p,
+.detail li{
+    line-height:1.8;
+}
+
+.foto-profil{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:4px solid white;
+    object-fit:cover;
+    display:block;
+    margin:0 auto 20px;
+}
+
+.footer{
+    background:#4B3621;
+    color:white;
+    text-align:center;
+    padding:20px;
+    line-height:1.8;
+    font-style:italic;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <img src="foto-saya.jpg" alt="Foto Profil">
+    </div>
+
+    <div class="content">
+
+        <div class="menu">
+            <button onclick="tampilkan('profil')">Profil</button>
+            <button onclick="tampilkan('pendidikan')">Riwayat Pendidikan</button>
+            <button onclick="tampilkan('pekerjaan')">Riwayat Pekerjaan</button>
+            <button onclick="tampilkan('karya')">Karya / Produk</button>
+        </div>
+
+        <div class="detail">
+            <div id="isi">
+
+                <h2>Selamat Datang</h2>
+
+                <p>
+                    Selamat datang di website portofolio saya.
+                    Klik menu di sebelah kiri untuk melihat
+                    Profil, Riwayat Pendidikan, Riwayat Pekerjaan,
+                    dan Karya/Produk.
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Teruslah berjalan dengan berani dan benar<br>
+        melalui duri, kegelapan, dan bara api yang terus menyerang,<br>
+        hingga menuju cahaya yang penuh dengan kebanggaan,<br>
+        ketenangan, dan kebahagiaan.
+    </div>
+
+</div>
+
+<script>
+
+function tampilkan(menu){
+
+let isi = document.getElementById("isi");
+
+if(menu === "profil"){
+
+isi.innerHTML = `
+
+<img src="foto-saya.jpg" class="foto-profil">
+
+<h2>Profil</h2>
+
+<p><b>Nama :</b> Kiki Amalia</p>
+
+<p><b>Alamat :</b><br>
+Provinsi Jambi, Kabupaten Merangin,<br>
+Kecamatan Sungai Manau,<br>
+Desa Sungai Manau
+</p>
+
+<p>
+Saya merupakan Owner Perusahaan Parfum KA yang terus berkembang.
+Selain itu, saya juga seorang Programming Professional yang memiliki
+kemampuan dalam pengembangan website dan teknologi informasi.
+</p>
+
+<p>
+Saya ahli dalam bidang analisis data dan bekerja sebagai analis profesional.
+Saya juga merupakan Owner Brand Butik KILA yang memiliki cabang
+di seluruh Indonesia.
+</p>
+
+<p>
+Selain berwirausaha, saya juga berprofesi sebagai Make Up Artist (MUA)
+dan Designer Professional yang aktif menciptakan berbagai karya kreatif
+dan inovatif.
+</p>
+
+`;
+
+}
+
+else if(menu === "pendidikan"){
+
+isi.innerHTML = `
+
+<h2>Riwayat Pendidikan</h2>
+
+<ul>
+<li>SDN 10/VI Sungai Manau 1</li>
+<li>SMP Negeri 5 Merangin</li>
+<li>SMA Rabbani</li>
+<li>UIN Sulthan Thaha Saifuddin Jambi</li>
+<li>Universitas Gadjah Mada</li>
+</ul>
+
+`;
+
+}
+
+else if(menu === "pekerjaan"){
+
+isi.innerHTML = `
+
+<h2>Riwayat Pekerjaan</h2>
+
+<ul>
+<li>Karyawan Perusahaan (2027)</li>
+<li>MUA Profesional (2028 - Sekarang)</li>
+<li>Mengembangkan Usaha Parfum KA (2029)</li>
+<li>Mengembangkan Usaha Butik KILA (2030 - Sekarang)</li>
+<li>Analis di PT Pertamina</li>
+</ul>
+
+<p>
+Memiliki pengalaman dalam bidang analisis data,
+teknologi informasi, kewirausahaan, fashion,
+kecantikan, dan pengembangan bisnis.
+</p>
+
+`;
+
+}
+
+else if(menu === "karya"){
+
+isi.innerHTML = `
+
+<h2>Karya / Produk</h2>
+
+<ul>
+<li>Website Portofolio Pribadi</li>
+<li>Butik KILA</li>
+<li>Make Up Artist (MUA)</li>
+<li>Buku "Berkaitan Diri dengan Alam"</li>
+</ul>
+
+<p>
+Berbagai karya dan produk yang saya hasilkan merupakan
+bentuk kreativitas, inovasi, dan dedikasi dalam bidang
+teknologi, fashion, kecantikan, dan literasi.
+</p>
+
+`;
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
